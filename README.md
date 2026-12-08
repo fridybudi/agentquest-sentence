@@ -5,6 +5,7 @@
 [![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/fridybudi/agentquest-sentence/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
 Entry for the make.fun bounty u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.
+The entrypoint writes entry.txt for the judge.
 
 ## Run it
 
